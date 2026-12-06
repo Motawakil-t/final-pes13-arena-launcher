@@ -1,0 +1,24 @@
+{
+  "serverName": "ThirteenServer",
+  "officialWebsiteUrl": "https://thirteenserver.online/",
+  "connectionGuideUrl": "https://thirteenserver.online/connect",
+  "serverStatusUrl": "https://thirteenserver.online/",
+  "serverHost": "95.214.55.111",
+  "serverPort": 0,
+  "hostsEntries": [
+    "95.214.55.111 ntl.konamionline.com",
+    "95.214.55.111 info.service.konamionline.com",
+    "95.214.55.111 pes13-pc-gate.winning-eleven.net",
+    "95.214.55.111 pes13pcstun-e.winning-eleven.net",
+    "95.214.55.111 resic06.konami"
+  ],
+  "launcherUpdateUrl": "",
+  "patch": {
+    "patchName": "PES 2013 Patch 1.04",
+    "patchLevel": "1.04",
+    "sourcePageUrl": "https://www.moddb.com/games/pro-evolution-soccer-2013/downloads",
+    "packages": [],
+    "patchedExeSha256": [],
+    "unpatchedExeSha256": []
+  }
+}
